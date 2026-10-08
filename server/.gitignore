@@ -7,5 +7,4 @@ obj/
 *.cache
 *.log
 
-appsettings.Development.json
 appsettings.json
